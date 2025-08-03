@@ -1,0 +1,9 @@
+{
+  "restaurantId": "restaurant001",
+  "restaurantName": "Test Restaurant",
+  "date": "2024-12-30",
+  "time": "19:00",
+  "guests": 4,
+  "totalPrice": "75.00",
+  "paymentMethod": "credit_card"
+}
