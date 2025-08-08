@@ -135,4 +135,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Support
 
-For support, please contact [your-bibekbibek9178@gamil.com](mailto:bibekbibek9178@gmail.com) or create an issue in the repository.
+For support, please contact [bibekbibek9178@gamil.com](mailto:bibekbibek9178@gmail.com) or create an issue in the repository.
